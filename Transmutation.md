@@ -1,0 +1,1 @@
+You can also use the Minium Stone to transmute items.

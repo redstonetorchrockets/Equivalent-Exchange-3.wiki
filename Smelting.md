@@ -1,0 +1,1 @@
+This recipes are using the Minium Stone as a slightly less efficient furnace.

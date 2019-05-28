@@ -1,0 +1,1 @@
+With the Minium Stone you can also transmute sand, cobblestone, grass and dirt.

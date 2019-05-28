@@ -1,1 +1,4 @@
-Welcome to the Equivalent-Exchange-3 wiki!
+Welcome to the Equivalent-Exchange-3 for MC Bedrock wiki!
+
+## Recipes
+
